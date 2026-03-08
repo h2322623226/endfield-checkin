@@ -1,0 +1,5 @@
+session.json
+checkin_log.txt
+debug.png
+__pycache__/
+*.pyc
