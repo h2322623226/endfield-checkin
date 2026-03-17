@@ -1,9 +1,3 @@
-"""
-Arknights Endfield 登入工具
-用途：手動執行一次，產生 session.json 供簽到腳本使用
-使用方式：python endfield_login.py
-"""
-
 import asyncio
 from playwright.async_api import async_playwright
 
